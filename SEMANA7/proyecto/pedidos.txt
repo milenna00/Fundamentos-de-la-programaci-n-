@@ -1,0 +1,4 @@
+[30/05/2026] Registro de pedidos de la cafeteria
+[12/11/2026] Cliente: Daniel | Estudiante: No | Items: Cafe=29, Sandwich=2, Jugo=3 | Subtotal: $1180.00 | Desc: $0.00 | IVA: $188.80 | Total: $1368.80
+[12/11/2026] Cliente: Regina | Estudiante: Si | Items: Cafe=1, Sandwich=2, Jugo=3 | Subtotal: $200.00 | Desc: $20.00 | IVA: $28.80 | Total: $208.80
+[12/11/2026] Cliente: Brenda | Estudiante: Si | Items: Cafe=9, Sandwich=4, Jugo=3 | Subtotal: $570.00 | Desc: $57.00 | IVA: $82.08 | Total: $595.08
